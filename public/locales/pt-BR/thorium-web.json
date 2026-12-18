@@ -58,7 +58,8 @@
                 "serverError": "Erro no servidor - tente novamente mais tarde.",
                 "clientError": "Solicitação inválida.",
                 "generic": "Não foi possível carregar a publicação."
-            }
+            },
+            "resize": "Redimensionar"
         },
         "navigation": {
             "scroll": {
@@ -115,6 +116,38 @@
                 "low": "Baixa",
                 "high": "Alta",
                 "max": "Máx"
+            }
+        },
+        "readAloud": {
+            "player": {
+                "actions": "Ações do reprodutor",
+                "mediaActions": "Ler ações em voz alta"
+            },
+            "settings": {
+                "voice": {
+                    "advanced": {
+                        "trigger": "Personalizar",
+                        "tooltip": "Personalizar voz, volume e pitch"
+                    }
+                },
+                "highlight": {
+                    "advanced": {
+                        "trigger": "Personalizar",
+                        "tooltip": "Personalizar estilos de destaque e cores"
+                    }
+                },
+                "prosody": {
+                    "advanced": {
+                        "trigger": "Personalizar",
+                        "tooltip": "Personalizar velocidade e pausas"
+                    }
+                },
+                "verbosity": {
+                    "advanced": {
+                        "trigger": "Personalizar",
+                        "tooltip": "Personalizar o que é anunciado e quando"
+                    }
+                }
             }
         }
     },
