@@ -58,7 +58,8 @@
                 "serverError": "Serverfel – försök igen senare.",
                 "clientError": "Ogiltig begäran.",
                 "generic": "Kan inte ladda boken."
-            }
+            },
+            "resize": "Ändra storlek"
         },
         "navigation": {
             "scroll": {
@@ -116,6 +117,38 @@
                 "label": "Visa uppslag som två sidor"
             },
             "divinaStripWidth": "Seriebredd"
+        },
+        "readAloud": {
+            "player": {
+                "actions": "Uppspelningsåtgärder",
+                "mediaActions": "Åtgärder för uppläsning"
+            },
+            "settings": {
+                "voice": {
+                    "advanced": {
+                        "trigger": "Anpassa",
+                        "tooltip": "Anpassa röst, volym och tonhöjd"
+                    }
+                },
+                "highlight": {
+                    "advanced": {
+                        "trigger": "Anpassa",
+                        "tooltip": "Anpassa markeringsstilar och färger"
+                    }
+                },
+                "prosody": {
+                    "advanced": {
+                        "trigger": "Anpassa",
+                        "tooltip": "Anpassa hastighet och pauser"
+                    }
+                },
+                "verbosity": {
+                    "advanced": {
+                        "trigger": "Anpassa",
+                        "tooltip": "Anpassa vad som läses upp och när"
+                    }
+                }
+            }
         }
     },
     "audio": {
