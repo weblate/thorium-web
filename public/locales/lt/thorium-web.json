@@ -58,7 +58,8 @@
                 "serverError": "Serverio klaida – prašome pabandyti vėliau.",
                 "clientError": "Netaisyklinga užklausa.",
                 "generic": "Nepavyko įkelti leidinio."
-            }
+            },
+            "resize": "Keisti dydį"
         },
         "navigation": {
             "scroll": {
@@ -116,6 +117,11 @@
                 "label": "Atvaizduoti du puslapius greta"
             },
             "divinaStripWidth": "Juostos plotis"
+        },
+        "readAloud": {
+            "player": {
+                "actions": "Grotuvo veiksmai"
+            }
         }
     },
     "audio": {
