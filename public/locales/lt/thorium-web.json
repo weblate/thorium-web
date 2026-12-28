@@ -121,6 +121,28 @@
         "readAloud": {
             "player": {
                 "actions": "Grotuvo veiksmai"
+            },
+            "settings": {
+                "voice": {
+                    "advanced": {
+                        "trigger": "Tinkinti"
+                    }
+                },
+                "highlight": {
+                    "advanced": {
+                        "trigger": "Tinkinti"
+                    }
+                },
+                "prosody": {
+                    "advanced": {
+                        "trigger": "Tinkinti"
+                    }
+                },
+                "verbosity": {
+                    "advanced": {
+                        "trigger": "Tinkinti"
+                    }
+                }
             }
         }
     },
